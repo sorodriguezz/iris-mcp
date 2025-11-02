@@ -2,6 +2,10 @@
 
 Model Context Protocol (MCP) server para documentación de IRIS ObjectScript. Proporciona acceso a documentación, ejemplos y herramientas de búsqueda para el desarrollo con InterSystems IRIS.
 
+<a href="https://glama.ai/mcp/servers/@sorodriguezz/iris-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@sorodriguezz/iris-mcp/badge" alt="IRIS ObjectScript Server MCP server" />
+</a>
+
 ## 🚀 Inicio Rápido
 
 ### Desarrollo Local
